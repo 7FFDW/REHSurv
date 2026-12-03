@@ -132,15 +132,3 @@ choose a code license before public distribution and cite the manuscript and
 the feature/data/pathway resources used. No code license is assumed here.
 
 
-## Regression fixes
-
-Coordinated leading negation is carried across bare list items and stops at
-contrastive connectors or a new explicit assertion. Validation folds without
-comparable survival pairs fail before training (no fallback selection metric).
-Feature suffix matching is case insensitive. During --test_only, an omitted
---data-dir uses the checkpoint location; an explicit CLI or JSON data_dir
-overrides it. Prepared report caches created before the negation fix must be
-regenerated and models retrained to use the corrected assertions. The English
-rule extractor is heuristic and does not guarantee arbitrary clinical syntax.
-
-Run regression checks: `python -m unittest discover -s tests -v`.
